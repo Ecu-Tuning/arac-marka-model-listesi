@@ -1,0 +1,90 @@
+[
+  {
+    "marka": "Toyota",
+    "model": "Hilux 2.4 D-4D",
+    "motor": "2GD-FTV",
+    "ecu": "Denso 89661",
+    "yil": "2015-2023",
+    "max_stage": 2
+  },
+  {
+    "marka": "Toyota",
+    "model": "Land Cruiser 200",
+    "motor": "1VD-FTV",
+    "ecu": "Denso 89661",
+    "yil": "2007-2021",
+    "max_stage": 1
+  },
+  {
+    "marka": "Honda",
+    "model": "Civic 1.5 Turbo",
+    "motor": "L15B7",
+    "ecu": "Keihin 37820",
+    "yil": "2017-2023",
+    "max_stage": 1
+  },
+  {
+    "marka": "Honda",
+    "model": "Type R FK8",
+    "motor": "K20C1",
+    "ecu": "Keihin 37820",
+    "yil": "2017-2022",
+    "max_stage": 2
+  },
+  {
+    "marka": "Hyundai",
+    "model": "Tucson 2.0 CRDi",
+    "motor": "D4HA",
+    "ecu": "Bosch EDC17C57",
+    "yil": "2015-2021",
+    "max_stage": 1
+  },
+  {
+    "marka": "KIA",
+    "model": "Sportage 2.0 CRDi",
+    "motor": "D4HA",
+    "ecu": "Bosch EDC17C57",
+    "yil": "2015-2022",
+    "max_stage": 1
+  },
+  {
+    "marka": "KIA",
+    "model": "Stinger 3.3T",
+    "motor": "G6DP",
+    "ecu": "Bosch MED17.9",
+    "yil": "2017-2023",
+    "max_stage": 1
+  },
+  {
+    "marka": "Nissan",
+    "model": "Navara 2.3 dCi",
+    "motor": "M9T",
+    "ecu": "Bosch EDC17CP11",
+    "yil": "2015-2023",
+    "max_stage": 1
+  },
+  {
+    "marka": "Nissan",
+    "model": "GT-R R35",
+    "motor": "VR38DETT",
+    "ecu": "Hitachi",
+    "yil": "2007-2022",
+    "max_stage": 1
+  },
+  {
+    "marka": "Mitsubishi",
+    "model": "L200 2.4 Di-D",
+    "motor": "4N15",
+    "ecu": "Bosch EDC17",
+    "yil": "2015-2023",
+    "max_stage": 2
+  },
+  {
+    "marka": "Mitsubishi",
+    "model": "Lancer Evo X",
+    "motor": "4B11T",
+    "ecu": "Mitsubishi EVO",
+    "yil": "2007-2016",
+    "max_stage": 3
+  }
+]
