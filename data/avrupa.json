@@ -1,0 +1,130 @@
+[
+  {
+    "marka": "BMW",
+    "model": "320d",
+    "motor": "B47 2.0d",
+    "ecu": "Bosch EDC17C56",
+    "yil": "2015-2023",
+    "max_stage": 2
+  },
+  {
+    "marka": "BMW",
+    "model": "330d",
+    "motor": "B57 3.0d",
+    "ecu": "Bosch MD1CP004",
+    "yil": "2019-2023",
+    "max_stage": 2
+  },
+  {
+    "marka": "BMW",
+    "model": "M340i",
+    "motor": "B58 3.0T",
+    "ecu": "Bosch MG1CS003",
+    "yil": "2019-2023",
+    "max_stage": 3
+  },
+  {
+    "marka": "BMW",
+    "model": "M3 F80",
+    "motor": "S55 3.0TT",
+    "ecu": "Bosch MSS70",
+    "yil": "2014-2018",
+    "max_stage": 3
+  },
+  {
+    "marka": "BMW",
+    "model": "M4 F82",
+    "motor": "S55 3.0TT",
+    "ecu": "Bosch MSS70",
+    "yil": "2014-2020",
+    "max_stage": 3
+  },
+  {
+    "marka": "Mercedes",
+    "model": "C220d W205",
+    "motor": "OM651",
+    "ecu": "Bosch EDC17CP46",
+    "yil": "2014-2018",
+    "max_stage": 2
+  },
+  {
+    "marka": "Mercedes",
+    "model": "E220d W213",
+    "motor": "OM654",
+    "ecu": "Bosch MD1CS006",
+    "yil": "2016-2023",
+    "max_stage": 2
+  },
+  {
+    "marka": "Mercedes",
+    "model": "AMG C63",
+    "motor": "M177",
+    "ecu": "Bosch ME17",
+    "yil": "2015-2021",
+    "max_stage": 2
+  },
+  {
+    "marka": "VW",
+    "model": "Golf 7 GTI",
+    "motor": "EA888 2.0TSI",
+    "ecu": "Bosch MED17.5.21",
+    "yil": "2013-2020",
+    "max_stage": 3
+  },
+  {
+    "marka": "VW",
+    "model": "Golf 7 R",
+    "motor": "EA888 2.0TSI",
+    "ecu": "Bosch MED17.5.21",
+    "yil": "2014-2020",
+    "max_stage": 3
+  },
+  {
+    "marka": "VW",
+    "model": "Golf 8 GTI",
+    "motor": "EA888 2.0TSI",
+    "ecu": "Bosch MG1CS011",
+    "yil": "2020-2023",
+    "max_stage": 2
+  },
+  {
+    "marka": "Audi",
+    "model": "RS3 8Y",
+    "motor": "EA855 2.5TTRS",
+    "ecu": "Bosch MED17",
+    "yil": "2021-2023",
+    "max_stage": 2
+  },
+  {
+    "marka": "Audi",
+    "model": "RS6 C8",
+    "motor": "V8 4.0TT",
+    "ecu": "Bosch MG1CS008",
+    "yil": "2020-2023",
+    "max_stage": 1
+  },
+  {
+    "marka": "Skoda",
+    "model": "Octavia 2.0 TDI",
+    "motor": "EA288",
+    "ecu": "Bosch EDC17C64",
+    "yil": "2013-2023",
+    "max_stage": 2
+  },
+  {
+    "marka": "Volvo",
+    "model": "XC60 D4",
+    "motor": "D4204T14",
+    "ecu": "Bosch MD1CS003",
+    "yil": "2017-2023",
+    "max_stage": 2
+  },
+  {
+    "marka": "Peugeot",
+    "model": "308 1.6 BlueHDi",
+    "motor": "DV6FC",
+    "ecu": "Bosch EDC17C60",
+    "yil": "2013-2021",
+    "max_stage": 1
+  }
+]
