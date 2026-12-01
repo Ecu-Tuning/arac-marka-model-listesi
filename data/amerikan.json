@@ -1,0 +1,42 @@
+[
+  {
+    "marka": "Ford",
+    "model": "Focus ST Mk3",
+    "motor": "EcoBoost 2.0T",
+    "ecu": "Bosch ME17.0.1",
+    "yil": "2012-2019",
+    "max_stage": 2
+  },
+  {
+    "marka": "Ford",
+    "model": "Focus RS Mk3",
+    "motor": "EcoBoost 2.3T",
+    "ecu": "Bosch ME17.0.1",
+    "yil": "2016-2018",
+    "max_stage": 2
+  },
+  {
+    "marka": "Ford",
+    "model": "Mustang 5.0",
+    "motor": "Coyote V8",
+    "ecu": "Bosch ME17.0",
+    "yil": "2015-2023",
+    "max_stage": 1
+  },
+  {
+    "marka": "Ford",
+    "model": "Ranger 2.0 EcoBlue",
+    "motor": "Lion 2.0d",
+    "ecu": "Bosch MD1",
+    "yil": "2019-2023",
+    "max_stage": 1
+  },
+  {
+    "marka": "Chevrolet",
+    "model": "Camaro SS 6.2",
+    "motor": "LT1 V8",
+    "ecu": "Bosch ME17",
+    "yil": "2016-2023",
+    "max_stage": 1
+  }
+]
